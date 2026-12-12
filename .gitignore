@@ -20,3 +20,6 @@ __pycache__/
 
 # No EXE
 *.exe
+
+# macOS Finder metadata
+.DS_Store
